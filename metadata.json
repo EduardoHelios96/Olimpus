@@ -1,0 +1,6 @@
+{
+  "name": "Olympos",
+  "description": "OLYMPOS: Ascension — 100% offline Ancient Greek RPG push-up tracker with scientific progression, Human Physiology Atlas, Room history, and local progress photo gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

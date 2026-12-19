@@ -1,0 +1,329 @@
+<resources>
+    <string name="app_name">Olympos</string>
+    <string name="app_full_title">OLYMPOS: ASCENSION</string>
+    <string name="app_tagline">From Mortal to God of Olympus</string>
+
+    <!-- Navigation -->
+    <string name="nav_temple">Temple</string>
+    <string name="nav_arena">Arena</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Language -->
+    <string name="lang_label">Language</string>
+    <string name="lang_en">English</string>
+    <string name="lang_es">Español</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_system_tag">[SYSTEM] INITIALIZATION</string>
+    <string name="onboarding_headline">AWAKEN, MORTAL</string>
+    <string name="onboarding_subtitle">The System has chosen you. Forged by push-ups, measured by science, tracked 100% offline on your device.</string>
+    <string name="onboarding_name_label">Warrior Name</string>
+    <string name="onboarding_name_placeholder">e.g. Leonidas</string>
+    <string name="onboarding_baseline_label">Max push-ups in one clean set</string>
+    <string name="onboarding_begin_btn">ENTER THE PALAESTRA</string>
+    <string name="onboarding_default_name">Initiate</string>
+
+    <!-- Ranks (10) -->
+    <string name="rank_0">Helot</string>
+    <string name="rank_1">Peasant</string>
+    <string name="rank_2">Palaestra Apprentice</string>
+    <string name="rank_3">Peltast</string>
+    <string name="rank_4">Hoplite</string>
+    <string name="rank_5">Spartan Strategos</string>
+    <string name="rank_6">Olympic Champion</string>
+    <string name="rank_7">Legendary Hero</string>
+    <string name="rank_8">Demigod</string>
+    <string name="rank_9">God of Olympus</string>
+
+    <string name="rank_desc_0">First steps out of shadow. Build joint tolerance and crisp form.</string>
+    <string name="rank_desc_1">Foundation awakened. Consistency outperforms intensity.</string>
+    <string name="rank_desc_2">Student of the sacred courtyard. Tempo under tension begins.</string>
+    <string name="rank_desc_3">Agile skirmisher. Volume and unilateral stability rise.</string>
+    <string name="rank_desc_4">Shield-bearer of the phalanx. Iron chest and disciplined pace.</string>
+    <string name="rank_desc_5">Master of war and recovery. Advanced leverage unlocked.</string>
+    <string name="rank_desc_6">Crowned in laurel. Peak strength-to-endurance ratio.</string>
+    <string name="rank_desc_7">Songs echo your reps. Explosive power and flawless posture.</string>
+    <string name="rank_desc_8">Half-divine musculature. Mastery across all biomechanical angles.</string>
+    <string name="rank_desc_9">Ascended summit. Eternal discipline governs the flesh.</string>
+
+    <!-- Attributes -->
+    <string name="attr_strength">Strength</string>
+    <string name="attr_endurance">Endurance</string>
+    <string name="attr_technique">Technique</string>
+    <string name="attr_discipline">Discipline</string>
+
+    <!-- Variants -->
+    <string name="var_standard">Standard</string>
+    <string name="var_diamond">Diamond</string>
+    <string name="var_incline">Incline</string>
+    <string name="var_decline">Decline</string>
+    <string name="var_archer">Archer</string>
+    <string name="var_plyometric">Plyometric</string>
+
+    <string name="var_muscles_standard">Pectoralis major, anterior deltoid, triceps, core</string>
+    <string name="var_muscles_diamond">Triceps brachii (long &amp; lateral heads), inner chest</string>
+    <string name="var_muscles_incline">Lower pectorals, anterior deltoid, serratus</string>
+    <string name="var_muscles_decline">Clavicular (upper) chest, anterior deltoids, triceps</string>
+    <string name="var_muscles_archer">Unilateral pecs, shoulder stabilizers, obliques</string>
+    <string name="var_muscles_plyometric">Fast-twitch chest fibers, triceps, elastic power</string>
+
+    <string name="var_form_standard">Hands slightly wider than shoulders, elbows 45°, rigid hollow-body plank, chest touches near floor.</string>
+    <string name="var_form_diamond">Thumbs and index fingers form a diamond under sternum; keep elbows tucked to avoid shoulder flare.</string>
+    <string name="var_form_incline">Hands elevated on a stable bench or wall; ideal for beginners or active recovery sets with reduced load.</string>
+    <string name="var_form_decline">Feet elevated 30–50 cm; brace glutes and abs hard so the lumbar spine never sags.</string>
+    <string name="var_form_archer">Wide stance; bend one arm while extending the opposite straight, shifting load laterally across the chest.</string>
+    <string name="var_form_plyometric">Controlled eccentric down, explosive concentric push clearing palms off the ground with soft elbows on landing.</string>
+
+    <string name="var_risk_low">Low Joint Risk</string>
+    <string name="var_risk_moderate">Moderate Wrist/Elbow Risk</string>
+    <string name="var_risk_high">High Impact / Shoulder Risk</string>
+
+    <string name="var_rec_reps">Load factor: %.2fx XP</string>
+    <string name="library_title">Biomechanics Codex</string>
+    <string name="library_subtitle">Execution, target musculature, and joint risk</string>
+    <string name="library_muscles_label">Primary Muscles</string>
+    <string name="library_form_label">Correct Execution</string>
+    <string name="library_rest_label">Recommended Rest: %1$ds</string>
+
+    <!-- Temple Dashboard -->
+    <string name="temple_greeting">AVE, %1$s</string>
+    <string name="temple_level_format">LVL %1$d</string>
+    <string name="temple_xp_format">%1$d / %2$d XP</string>
+    <string name="temple_streak_label">Streak</string>
+    <string name="temple_streak_days">%1$d days</string>
+    <string name="temple_total_label">Lifetime Reps</string>
+    <string name="temple_weekly_label">7-Day Volume</string>
+    <string name="temple_daily_quest">DAILY MISSION</string>
+    <string name="temple_redemption_quest">REDEMPTION QUEST</string>
+    <string name="temple_quest_progress">%1$d / %2$d reps</string>
+    <string name="temple_quest_done">COMPLETED</string>
+    <string name="temple_quest_reward">Reward: +%1$d XP</string>
+    <string name="temple_redemption_reward">Restores %1$d lost level(s) + %2$d XP</string>
+    <string name="temple_start_arena">ENTER ARENA</string>
+    <string name="temple_view_codex">VARIANT CODEX</string>
+    <string name="temple_attributes_title">ATHLETE ATTRIBUTES</string>
+    <string name="temple_recovery_ok">Optimal Recovery</string>
+    <string name="temple_recovery_ok_desc">Neuromuscular load is balanced. Proceed with progressive overload.</string>
+    <string name="temple_recovery_warn">Overtraining Alert</string>
+    <string name="temple_recovery_warn_desc">48h volume exceeded 180% of baseline. Take a deload day with incline sets or mobility.</string>
+    <string name="temple_recovery_rest">Ready for Peak Set</string>
+    <string name="temple_focus_variant">Active Focus: %1$s</string>
+    <string name="temple_penalty_banner">[SYSTEM] PENALTY: -%1$d lvl — Demoted to %2$s</string>
+    <string name="temple_rank_ladder_title">ASCENSION LADDER</string>
+
+    <!-- Arena -->
+    <string name="arena_title">THE ARENA</string>
+    <string name="arena_subtitle">Forged under gravity &amp; tempo</string>
+    <string name="arena_mode_touch">Touch</string>
+    <string name="arena_mode_proximity">Proximity</string>
+    <string name="arena_mode_manual">Manual</string>
+    <string name="arena_variant_label">Variant</string>
+    <string name="arena_current_set">CURRENT SET</string>
+    <string name="arena_tap_hint">TAP TO COUNT</string>
+    <string name="arena_prox_hint">LOWER CHEST / NOSE NEAR SENSOR</string>
+    <string name="arena_prox_unavailable">Proximity sensor unavailable on this device. Use Touch or Manual mode.</string>
+    <string name="arena_prox_ready">Sensor Armed — Active</string>
+    <string name="arena_prox_triggered">REP DETECTED!</string>
+    <string name="arena_manual_label">Reps Completed</string>
+    <string name="arena_manual_add">ADD SET</string>
+    <string name="arena_save_set">LOG SET</string>
+    <string name="arena_undo_rep">Undo -1</string>
+    <string name="arena_reset_set">Reset</string>
+    <string name="arena_rest_title">SCIENTIFIC REST TIMER</string>
+    <string name="arena_rest_start">Start Rest (%1$ds)</string>
+    <string name="arena_rest_skip">Skip</string>
+    <string name="arena_rest_ready">REST COMPLETE — NEXT SET</string>
+    <string name="arena_cadence_title">TEMPO CADENCE (2-1-1)</string>
+    <string name="arena_cadence_start">Start Pacer</string>
+    <string name="arena_cadence_stop">Stop Pacer</string>
+    <string name="arena_phase_down">LOWER (2s)</string>
+    <string name="arena_phase_hold">PAUSE (1s)</string>
+    <string name="arena_phase_up">PUSH (1s)</string>
+    <string name="arena_phase_idle">2s Down • 1s Hold • 1s Up</string>
+    <string name="arena_session_today">TODAY: %1$d / %2$d</string>
+    <string name="arena_xp_preview">+%1$d XP est.</string>
+    <string name="arena_set_saved_msg">[SYSTEM] Set logged: %1$d %2$s (+%3$d XP)</string>
+    <string name="arena_quest_complete_msg">[SYSTEM] Daily Mission completed: +%1$d XP</string>
+    <string name="arena_level_up_msg">[SYSTEM] LEVEL UP! You are now LVL %1$d — %2$s</string>
+    <string name="arena_redemption_complete_msg">[SYSTEM] Redemption Quest cleared! Rank restored to LVL %1$d</string>
+    <string name="arena_decrease_rep">Decrease reps</string>
+    <string name="arena_increase_rep">Increase reps</string>
+
+    <!-- Ascension Gallery (100% Local & Offline) -->
+    <string name="gallery_title">ASCENSION GALLERY</string>
+    <string name="gallery_subtitle">Private offline transformation archive</string>
+    <string name="gallery_offline_badge">100% LOCAL • OFFLINE</string>
+    <string name="gallery_privacy_note">Photos are saved solely inside private app storage (internal memory). No internet, cloud, or external APIs are ever used.</string>
+    <string name="gallery_capture_camera">Take Photo</string>
+    <string name="gallery_pick_photo">Choose Photo</string>
+    <string name="gallery_pending_title">READY TO ARCHIVE</string>
+    <string name="gallery_note_label">Optional note</string>
+    <string name="gallery_note_placeholder">e.g. Week 4 morning light, after diamond sets</string>
+    <string name="gallery_save_btn">SAVE PROGRESS PHOTO</string>
+    <string name="gallery_discard_btn">Discard</string>
+    <string name="gallery_error_empty">Take or choose a photo first.</string>
+    <string name="gallery_save_error">Could not save the selected photo.</string>
+    <string name="gallery_saved_banner">[SYSTEM] Photo archived locally at LVL %1$d</string>
+    <string name="gallery_deleted_banner">[SYSTEM] Photo and file permanently deleted</string>
+    <string name="gallery_note_updated">Photo note updated.</string>
+    <string name="gallery_camera_denied">Camera permission denied. You can still choose a photo from your device.</string>
+    <string name="gallery_empty_title">Your chronicle begins today</string>
+    <string name="gallery_empty_desc">Take or choose your Day 1 photo to build a private visual timeline paired with your real level, streak, and push-up totals.</string>
+    <string name="gallery_compare_title">BEFORE &amp; AFTER COMPARATOR</string>
+    <string name="gallery_compare_mode_slider">Slider</string>
+    <string name="gallery_compare_mode_side">Side by Side</string>
+    <string name="gallery_compare_before_chip">Before</string>
+    <string name="gallery_compare_after_chip">After</string>
+    <string name="gallery_compare_pick_hint">Select any two photos to compare:</string>
+    <string name="gallery_diff_level">Level Δ</string>
+    <string name="gallery_diff_streak">Streak Δ</string>
+    <string name="gallery_diff_reps">Total Reps Δ</string>
+    <string name="gallery_diff_days_unit">%1$dd</string>
+    <string name="gallery_timeline_title">CHRONOLOGICAL ARCHIVE</string>
+    <string name="gallery_day_one_badge">DAY 1</string>
+    <string name="gallery_latest_badge">LATEST</string>
+    <string name="gallery_photo_level">LVL %1$d</string>
+    <string name="gallery_photo_reps">%1$d total</string>
+    <string name="gallery_photo_daily">%1$d reps today</string>
+    <string name="gallery_delete_title">Delete Progress Photo?</string>
+    <string name="gallery_delete_body">This permanently removes both the database record and the local image file from this device.</string>
+    <string name="gallery_delete_cd">Delete photo</string>
+    <string name="gallery_slider_cd">Before and after comparison slider</string>
+    <string name="gallery_detail_title">PHOTO SNAPSHOT</string>
+    <string name="gallery_detail_set_before">Set as Before</string>
+    <string name="gallery_detail_set_after">Set as After</string>
+    <string name="gallery_detail_save_note">Save Note</string>
+    <string name="gallery_detail_close">Close</string>
+    <string name="gallery_photo_count">%1$d archived</string>
+    <string name="gallery_photo_cd">Progress photo from %1$s</string>
+
+    <!-- History -->
+    <string name="history_title">CHRONICLES</string>
+    <string name="history_subtitle">Volume, records &amp; ascension log</string>
+    <string name="history_tab_stats">Analytics</string>
+    <string name="history_tab_codex">Codex</string>
+    <string name="history_chart_7d">7 Days</string>
+    <string name="history_chart_30d">30 Days</string>
+    <string name="history_pr_set">Best Single Set</string>
+    <string name="history_pr_day">Best Daily Volume</string>
+    <string name="history_sessions_count">Total Sets</string>
+    <string name="history_calendar_title">DISCIPLINE CALENDAR (28D)</string>
+    <string name="history_recent_sets">RECENT SETS</string>
+    <string name="history_rank_log">LEVEL &amp; RANK LOG</string>
+    <string name="history_empty_sets">No sets recorded yet. Visit the Arena to begin your ascent.</string>
+    <string name="history_empty_rank_log">No rank shifts yet. Complete daily missions to ascend.</string>
+    <string name="history_delete_set_cd">Delete set</string>
+    <string name="history_set_meta">%1$s • +%2$d XP</string>
+    <string name="history_reps_unit">%1$d reps</string>
+    <string name="history_log_penalty">PENALTY</string>
+    <string name="history_log_ascend">ASCENSION</string>
+    <string name="history_log_redemption">REDEMPTION</string>
+    <string name="history_chart_empty">Train in the Arena to chart your progress.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">SANCTUM</string>
+    <string name="settings_subtitle">System rules, privacy &amp; backups</string>
+    <string name="settings_profile_section">WARRIOR IDENTITY</string>
+    <string name="settings_save_name">Save</string>
+    <string name="settings_name_saved">Warrior name updated.</string>
+    <string name="settings_training_section">SCIENTIFIC DEFAULTS</string>
+    <string name="settings_rest_label">Default Rest Between Sets: %1$ds</string>
+    <string name="settings_cadence_toggle">Enable 2-1-1 Cadence Audio/Haptic</string>
+    <string name="settings_haptic_toggle">Haptic Feedback in Arena</string>
+    <string name="settings_backup_section">LOCAL EXPORT &amp; BACKUP</string>
+    <string name="settings_export_json">Export JSON Backup</string>
+    <string name="settings_export_csv">Export CSV Ledger</string>
+    <string name="settings_export_success">Backup ready to share (%1$s).</string>
+    <string name="settings_export_error">Could not export backup.</string>
+    <string name="settings_privacy_section">PRIVACY &amp; ARCHITECTURE</string>
+    <string name="settings_privacy_body">OLYMPOS: Ascension is 100% local and offline. All workout logs, rank history, and progress photos stay exclusively inside private app storage (Room SQLite + internal files). Internet permission, cloud backup, and external APIs are completely removed.</string>
+    <string name="settings_sim_section">SYSTEM TEST</string>
+    <string name="settings_sim_penalty_btn">Check Missed-Day Penalty</string>
+    <string name="settings_sim_penalty_none">No missed-day penalty pending. Streak intact!</string>
+    <string name="settings_danger_section">RESET DATA</string>
+    <string name="settings_reset_btn">Erase Local Progress</string>
+    <string name="settings_reset_confirm_title">Erase All Progress?</string>
+    <string name="settings_reset_confirm_body">This permanently deletes all push-up sets, rank logs, and private progress photos on this device.</string>
+    <string name="settings_confirm">Erase</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_version">OLYMPOS: Ascension v2.0 (Offline)</string>
+
+    <!-- v1.1 Tabs & Calendar -->
+    <string name="history_tab_variants">Variants</string>
+    <string name="history_tab_physiology">Physiology</string>
+    <string name="history_tab_codex_physio">Codex / Physiology</string>
+    <string name="calendar_legend_today">Gold border = Today</string>
+    <string name="calendar_day_cd">Day %1$d: %2$d reps</string>
+    <string name="radar_vertex_format">%1$s %2$d</string>
+
+    <!-- v1.1 Arena Warm-Up & Live Physiology Process -->
+    <string name="warmup_title">PRE-ARENA WARM-UP</string>
+    <string name="warmup_subtitle">Optional 3-step joint prep (%1$d/3)</string>
+    <string name="warmup_ready">JOINTS PRIMED</string>
+    <string name="warmup_step_wrists">Wrist Mobility</string>
+    <string name="warmup_step_wrists_desc">10 slow wrist circles + palm pulses on floor to prep radiocarpal joints.</string>
+    <string name="warmup_step_scapula">Scapular Retraction</string>
+    <string name="warmup_step_scapula_desc">10 scapular push-ups (protract/retract) to activate serratus anterior.</string>
+    <string name="warmup_step_cuff">Rotator Cuff Activation</string>
+    <string name="warmup_step_cuff_desc">12 gentle external rotations or wall angels to center the humeral head.</string>
+
+    <string name="live_phys_title">LIVE PROCESS</string>
+    <string name="live_phys_set_time">Set time: %1$ds</string>
+    <string name="live_phys_idle_badge">READY — STANDBY</string>
+    <string name="live_phys_idle_desc">Start a set or rest timer to observe your active energy system in real time.</string>
+    <string name="live_phys_atp_badge">ATP-PCr SYSTEM (0–10s)</string>
+    <string name="live_phys_atp_desc">Phosphagen system dominates: intramuscular phosphocreatine rapidly regenerates ATP for maximal explosive force without significant acidosis.</string>
+    <string name="live_phys_glyc_badge">ANAEROBIC GLYCOLYSIS (10–90s)</string>
+    <string name="live_phys_glyc_desc">Fast glycolysis takes over: muscle glycogen breaks down rapidly into ATP, releasing H⁺ ions and lactate that progressively raise intramuscular acidosis and fatigue.</string>
+    <string name="live_phys_ox_badge">OXIDATIVE PATHWAY (90s+)</string>
+    <string name="live_phys_ox_desc">Mitochondrial oxidative phosphorylation increases its share as intensity stabilizes, supplying aerobic ATP for high-rep endurance sets.</string>
+    <string name="live_phys_rest_badge">PCr RESYNTHESIS (%1$d%% est.)</string>
+    <string name="live_phys_rest_desc">During a 60–120s rest, ~85–95% of depleted intramuscular ATP-PCr stores are restored via aerobic metabolism while intracellular H⁺ ions are buffered.</string>
+
+    <!-- v1.1 SAF Export -->
+    <string name="settings_saf_saved">Backup saved to selected location (%1$s).</string>
+    <string name="settings_saf_cancelled">Export cancelled.</string>
+
+    <!-- v1.1 Atlas of Human Physiology (5 Evidence-Based Sections) -->
+    <string name="phys_atlas_title">Physiology Atlas</string>
+    <string name="phys_atlas_subtitle">Evidence-based exercise science behind every push-up</string>
+    <string name="phys_key_metrics">KEY METRICS</string>
+    <string name="phys_myth_label">EVIDENCE NOTE</string>
+
+    <string name="phys_s1_title">1. Push-Up Biomechanics</string>
+    <string name="phys_s1_tag">SECOND-CLASS LEVER</string>
+    <string name="phys_s1_body">The standard push-up acts as a second-class lever: the toes form the fulcrum, the center of mass (resistance) lies between feet and hands, and the palms apply force. Because load shifts with hand elevation, exact mechanical tension changes predictably across variants.</string>
+    <string name="phys_s1_metrics">Incline: ~41–55% BW • Standard: ~64% BW • Decline: ~70–75% BW</string>
+    <string name="phys_s1_detail">Primary movers: pectoralis major (horizontal adduction), anterior deltoid (shoulder flexion), and triceps brachii (elbow extension). Serratus anterior stabilizes scapular protraction/upward rotation while transversus abdominis and rectus abdominis maintain an isometric neutral spine.</string>
+    <string name="phys_s1_myth">Sagging hips reduce core demand and compress lumbar facets. Keep glutes braced and elbows near ~45° to minimize subacromial impingement.</string>
+
+    <string name="phys_s2_title">2. Energy Systems (Bioenergetics)</string>
+    <string name="phys_s2_tag">THREE ATP PATHWAYS</string>
+    <string name="phys_s2_body">Muscle fibers never stop using ATP; instead, three overlapping metabolic systems shift predominance according to set duration and mechanical intensity.</string>
+    <string name="phys_s2_metrics">ATP-PCr: 0–10s • Glycolysis: 10–90s • Oxidative: Rest &amp; 90s+</string>
+    <string name="phys_s2_detail">ATP-Phosphocreatine (phosphagens) fuels peak explosive reps (0–10s). Anaerobic glycolysis breaks down muscle glycogen rapidly during moderate-to-long sets (10–90s), increasing H⁺ ion accumulation and intramuscular lactate. The oxidative system resynthesizes ATP-PCr (~85–95% in 90–120s) between sets and sustains very long endurance bouts.</string>
+    <string name="phys_s2_myth">Lactate is NOT a toxic waste causing next-day soreness—it is a reusable energy substrate and actually helps buffer proton (H⁺) acidity during intense sets.</string>
+
+    <string name="phys_s3_title">3. Muscle Physiology &amp; Hypertrophy</string>
+    <string name="phys_s3_tag">SLIDING FILAMENTS</string>
+    <string name="phys_s3_body">Neural action potentials trigger Ca²⁺ release from the sarcoplasmic reticulum, exposing binding sites on actin filaments so myosin heads form cross-bridges and pull filaments inward (sliding filament theory), generating concentric, eccentric, or isometric force.</string>
+    <string name="phys_s3_metrics">Tension • Metabolic Stress • Micro-damage • Satellite Cells</string>
+    <string name="phys_s3_detail">Three primary drivers govern hypertrophy: (1) high mechanical tension across full range of motion (slow 2s eccentric amplifies it), (2) metabolic stress from high-effort reps near fatigue, and (3) controlled microscopic structural disruption. Satellite cells proliferate and donate nuclei to repair and thicken muscle fibers.</string>
+    <string name="phys_s3_myth">Muscle cannot be "toned" separately from hypertrophy and fat loss—visible definition comes from preserving/growing myofibrils alongside systemic energy balance.</string>
+
+    <string name="phys_s4_title">4. Nervous System &amp; Progressive Overload</string>
+    <string name="phys_s4_tag">HENNEMAN SIZE PRINCIPLE</string>
+    <string name="phys_s4_body">Early strength gains (first 4–6 weeks) stem largely from central nervous system (CNS) efficiency rather than huge fiber growth: better intermuscular coordination, higher firing frequency (rate coding), and reduced antagonist co-activation.</string>
+    <string name="phys_s4_metrics">Motor Units • Firing Rate • CNS Fatigue • 48h Supercompensation</string>
+    <string name="phys_s4_detail">According to Henneman\'s Size Principle, low-threshold slow motor units are recruited first, while high-threshold fast-twitch fibers engage under high force or approaching muscular failure. Progressive overload systematically raises tension, reps, or leverage while allowing ~48 hours of recovery for neural and structural supercompensation.</string>
+    <string name="phys_s4_myth">Training to extreme failure every single day elevates CNS fatigue and degrades bar/rep speed, stalling performance rather than accelerating growth.</string>
+
+    <string name="phys_s5_title">5. Recovery, Pain &amp; Red Flags</string>
+    <string name="phys_s5_tag">DOMS VS INJURY</string>
+    <string name="phys_s5_body">Distinguishing normal muscular adaptation from joint or tendon overload protects long-term ascension. Recovery happens outside the Arena through sleep, protein intake, and load management.</string>
+    <string name="phys_s5_metrics">DOMS: 24–72h • Sleep GH Pulse • MPS: ~24–48h</string>
+    <string name="phys_s5_detail">DOMS (Delayed Onset Muscle Soreness) feels like diffuse, symmetrical muscular tenderness peaking 24–72h post-novel stimulus and easing with light movement. Sharp, pinpoint, unilateral pain inside the wrist, elbow, or shoulder joint—or pain worsening each rep—signals tendon/articular irritation requiring rest or regression to incline sets.</string>
+    <string name="phys_s5_myth">Deep slow-wave sleep drives growth hormone (GH) pulses and coordinates elevated muscle protein synthesis (MPS). Lactic acid clears within ~60 minutes and does NOT cause DOMS.</string>
+</resources>

@@ -1,0 +1,329 @@
+<resources>
+    <string name="app_name">Olympos</string>
+    <string name="app_full_title">OLYMPOS: ASCENSION</string>
+    <string name="app_tagline">De Mortal a Dios del Olimpo</string>
+
+    <!-- Navegación -->
+    <string name="nav_temple">Templo</string>
+    <string name="nav_arena">Arena</string>
+    <string name="nav_gallery">Galería</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Idioma -->
+    <string name="lang_label">Idioma</string>
+    <string name="lang_en">English</string>
+    <string name="lang_es">Español</string>
+
+    <!-- Bienvenida -->
+    <string name="onboarding_system_tag">[SISTEMA] INICIALIZACIÓN</string>
+    <string name="onboarding_headline">DESPIERTA, MORTAL</string>
+    <string name="onboarding_subtitle">El Sistema te ha elegido. Forjado con flexiones, medido por la ciencia y guardado 100% offline en tu dispositivo.</string>
+    <string name="onboarding_name_label">Nombre del Guerrero</string>
+    <string name="onboarding_name_placeholder">ej. Leónidas</string>
+    <string name="onboarding_baseline_label">Máximo de flexiones en una serie limpia</string>
+    <string name="onboarding_begin_btn">ENTRAR A LA PALESTRA</string>
+    <string name="onboarding_default_name">Iniciado</string>
+
+    <!-- Rangos (10) -->
+    <string name="rank_0">Siervo / Ilota</string>
+    <string name="rank_1">Campesino</string>
+    <string name="rank_2">Aprendiz de Palestra</string>
+    <string name="rank_3">Peltasta</string>
+    <string name="rank_4">Hoplita</string>
+    <string name="rank_5">Estratega / Espartano</string>
+    <string name="rank_6">Campeón Olímpico</string>
+    <string name="rank_7">Héroe Legendario</string>
+    <string name="rank_8">Semidiós</string>
+    <string name="rank_9">Dios del Olimpo</string>
+
+    <string name="rank_desc_0">Primeros pasos fuera de la sombra. Construye tolerancia articular y técnica limpia.</string>
+    <string name="rank_desc_1">Cimiento despierto. La constancia supera a la intensidad.</string>
+    <string name="rank_desc_2">Discípulo del patio sagrado. Comienza el tiempo bajo tensión.</string>
+    <string name="rank_desc_3">Escaramuzador ágil. Aumenta el volumen y la estabilidad unilateral.</string>
+    <string name="rank_desc_4">Portador de escudo en la falange. Pecho de hierro y cadencia disciplinada.</string>
+    <string name="rank_desc_5">Maestro de guerra y recuperación. Palancas avanzadas desbloqueadas.</string>
+    <string name="rank_desc_6">Coronado de laurel. Máxima relación entre fuerza y resistencia.</string>
+    <string name="rank_desc_7">Los cantos resuenan tus series. Potencia explosiva y postura impecable.</string>
+    <string name="rank_desc_8">Musculatura semidivina. Dominio total de todos los ángulos biomecánicos.</string>
+    <string name="rank_desc_9">Cima alcanzada. La disciplina eterna gobierna la carne.</string>
+
+    <!-- Atributos -->
+    <string name="attr_strength">Fuerza</string>
+    <string name="attr_endurance">Resistencia</string>
+    <string name="attr_technique">Técnica</string>
+    <string name="attr_discipline">Disciplina</string>
+
+    <!-- Variantes -->
+    <string name="var_standard">Estándar</string>
+    <string name="var_diamond">Diamante</string>
+    <string name="var_incline">Inclinada</string>
+    <string name="var_decline">Declinada</string>
+    <string name="var_archer">Arquero</string>
+    <string name="var_plyometric">Pliométrica</string>
+
+    <string name="var_muscles_standard">Pectoral mayor, deltoides anterior, tríceps, core</string>
+    <string name="var_muscles_diamond">Tríceps braquial (cabeza larga y lateral), pectoral interno</string>
+    <string name="var_muscles_incline">Pectoral inferior, deltoides anterior, serrato</string>
+    <string name="var_muscles_decline">Pectoral clavicular (superior), deltoides anterior, tríceps</string>
+    <string name="var_muscles_archer">Pectoral unilateral, estabilizadores del hombro, oblicuos</string>
+    <string name="var_muscles_plyometric">Fibras rápidas de pecho, tríceps, potencia elástica</string>
+
+    <string name="var_form_standard">Manos un poco más anchas que los hombros, codos a 45°, plancha rígida y pecho cerca del suelo.</string>
+    <string name="var_form_diamond">Pulgares e índices forman un diamante bajo el esternón; mantén los codos pegados al cuerpo.</string>
+    <string name="var_form_incline">Manos elevadas en un banco estable; ideal para principiantes o recuperación activa con menor carga.</string>
+    <string name="var_form_decline">Pies elevados 30–50 cm; contrae glúteos y abdomen para evitar arquear la zona lumbar.</string>
+    <string name="var_form_archer">Apertura amplia; flexiona un brazo mientras extiendes el otro, desplazando la carga lateralmente.</string>
+    <string name="var_form_plyometric">Bajada controlada y empuje explosivo despegando las palmas, aterrizando con codos suaves.</string>
+
+    <string name="var_risk_low">Riesgo Articular Bajo</string>
+    <string name="var_risk_moderate">Riesgo Moderado Muñeca/Codo</string>
+    <string name="var_risk_high">Riesgo Alto Impacto/Hombro</string>
+
+    <string name="var_rec_reps">Factor de carga: %.2fx XP</string>
+    <string name="library_title">Códice Biomecánico</string>
+    <string name="library_subtitle">Ejecución, músculos principales y riesgo articular</string>
+    <string name="library_muscles_label">Músculos Principales</string>
+    <string name="library_form_label">Ejecución Correcta</string>
+    <string name="library_rest_label">Descanso Recomendado: %1$ds</string>
+
+    <!-- Dashboard Templo -->
+    <string name="temple_greeting">AVE, %1$s</string>
+    <string name="temple_level_format">NVL %1$d</string>
+    <string name="temple_xp_format">%1$d / %2$d XP</string>
+    <string name="temple_streak_label">Racha</string>
+    <string name="temple_streak_days">%1$d días</string>
+    <string name="temple_total_label">Volumen Total</string>
+    <string name="temple_weekly_label">Volumen 7 Días</string>
+    <string name="temple_daily_quest">MISIÓN DIARIA</string>
+    <string name="temple_redemption_quest">MISIÓN DE REDENCIÓN</string>
+    <string name="temple_quest_progress">%1$d / %2$d reps</string>
+    <string name="temple_quest_done">COMPLETADA</string>
+    <string name="temple_quest_reward">Recompensa: +%1$d XP</string>
+    <string name="temple_redemption_reward">Recupera %1$d nivel(es) perdido(s) + %2$d XP</string>
+    <string name="temple_start_arena">ENTRAR A LA ARENA</string>
+    <string name="temple_view_codex">CÓDICE DE VARIANTES</string>
+    <string name="temple_attributes_title">ATRIBUTOS DEL ATLETA</string>
+    <string name="temple_recovery_ok">Recuperación Óptima</string>
+    <string name="temple_recovery_ok_desc">La carga neuromuscular está equilibrada. Continúa con la sobrecarga progresiva.</string>
+    <string name="temple_recovery_warn">Alerta de Sobreentrenamiento</string>
+    <string name="temple_recovery_warn_desc">El volumen de 48h superó el 180% de tu base. Prioriza descanso activo o series inclinadas.</string>
+    <string name="temple_recovery_rest">Listo para Récord</string>
+    <string name="temple_focus_variant">Enfoque activo: %1$s</string>
+    <string name="temple_penalty_banner">[SISTEMA] PENALIZACIÓN: -%1$d nvl — Has descendido a %2$s</string>
+    <string name="temple_rank_ladder_title">ESCALAFÓN OLÍMPICO</string>
+
+    <!-- Arena -->
+    <string name="arena_title">LA ARENA</string>
+    <string name="arena_subtitle">Forjado bajo gravedad y cadencia</string>
+    <string name="arena_mode_touch">Táctil</string>
+    <string name="arena_mode_proximity">Proximidad</string>
+    <string name="arena_mode_manual">Manual</string>
+    <string name="arena_variant_label">Variante</string>
+    <string name="arena_current_set">SERIE ACTUAL</string>
+    <string name="arena_tap_hint">TOCA PARA CONTAR</string>
+    <string name="arena_prox_hint">ACERCA EL PECHO / NARIZ AL SENSOR</string>
+    <string name="arena_prox_unavailable">Sensor de proximidad no disponible. Usa modo Táctil o Manual.</string>
+    <string name="arena_prox_ready">Sensor Armado — Activo</string>
+    <string name="arena_prox_triggered">¡REP DETECTADA!</string>
+    <string name="arena_manual_label">Repeticiones Completadas</string>
+    <string name="arena_manual_add">AÑADIR SERIE</string>
+    <string name="arena_save_set">GUARDAR SERIE</string>
+    <string name="arena_undo_rep">Deshacer -1</string>
+    <string name="arena_reset_set">Reiniciar</string>
+    <string name="arena_rest_title">TEMPORIZADOR CIENTÍFICO</string>
+    <string name="arena_rest_start">Iniciar Descanso (%1$ds)</string>
+    <string name="arena_rest_skip">Omitir</string>
+    <string name="arena_rest_ready">DESCANSO LISTO — SIGUIENTE SERIE</string>
+    <string name="arena_cadence_title">CADENCIA (2-1-1)</string>
+    <string name="arena_cadence_start">Iniciar Guía</string>
+    <string name="arena_cadence_stop">Detener Guía</string>
+    <string name="arena_phase_down">BAJADA (2s)</string>
+    <string name="arena_phase_hold">PAUSA (1s)</string>
+    <string name="arena_phase_up">SUBIDA (1s)</string>
+    <string name="arena_phase_idle">2s Bajada • 1s Pausa • 1s Subida</string>
+    <string name="arena_session_today">HOY: %1$d / %2$d</string>
+    <string name="arena_xp_preview">+%1$d XP est.</string>
+    <string name="arena_set_saved_msg">[SISTEMA] Serie guardada: %1$d %2$s (+%3$d XP)</string>
+    <string name="arena_quest_complete_msg">[SISTEMA] Has completado la Misión Diaria: +%1$d XP</string>
+    <string name="arena_level_up_msg">[SISTEMA] ¡SUBIDA DE NIVEL! Ahora eres NVL %1$d — %2$s</string>
+    <string name="arena_redemption_complete_msg">[SISTEMA] ¡Misión de Redención completada! Rango restaurado a NVL %1$d</string>
+    <string name="arena_decrease_rep">Reducir repeticiones</string>
+    <string name="arena_increase_rep">Aumentar repeticiones</string>
+
+    <!-- Galería de Ascensión (100% Local y Offline) -->
+    <string name="gallery_title">GALERÍA DE ASCENSIÓN</string>
+    <string name="gallery_subtitle">Archivo visual privado sin conexión</string>
+    <string name="gallery_offline_badge">100% LOCAL • OFFLINE</string>
+    <string name="gallery_privacy_note">Tus fotos se guardan exclusivamente en la memoria interna privada de la app. Sin internet, sin nube y sin APIs externas.</string>
+    <string name="gallery_capture_camera">Tomar Foto</string>
+    <string name="gallery_pick_photo">Elegir Foto</string>
+    <string name="gallery_pending_title">LISTA PARA ARCHIVAR</string>
+    <string name="gallery_note_label">Nota opcional</string>
+    <string name="gallery_note_placeholder">ej. Semana 4, luz matutina tras series diamante</string>
+    <string name="gallery_save_btn">GUARDAR FOTO DE PROGRESO</string>
+    <string name="gallery_discard_btn">Descartar</string>
+    <string name="gallery_error_empty">Toma o elige una foto primero.</string>
+    <string name="gallery_save_error">No se pudo guardar la foto seleccionada.</string>
+    <string name="gallery_saved_banner">[SISTEMA] Foto archivada localmente en NVL %1$d</string>
+    <string name="gallery_deleted_banner">[SISTEMA] Foto y archivo eliminados permanentemente</string>
+    <string name="gallery_note_updated">Nota actualizada.</string>
+    <string name="gallery_camera_denied">Permiso de cámara denegado. Aún puedes elegir una foto de tu dispositivo.</string>
+    <string name="gallery_empty_title">Tu crónica visual comienza hoy</string>
+    <string name="gallery_empty_desc">Toma o elige tu foto del Día 1 para crear un historial privado junto con tu nivel, racha y flexiones acumuladas reales.</string>
+    <string name="gallery_compare_title">COMPARADOR ANTES Y DESPUÉS</string>
+    <string name="gallery_compare_mode_slider">Deslizador</string>
+    <string name="gallery_compare_mode_side">Lado a lado</string>
+    <string name="gallery_compare_before_chip">Antes</string>
+    <string name="gallery_compare_after_chip">Después</string>
+    <string name="gallery_compare_pick_hint">Elige dos fotos cualesquiera para comparar:</string>
+    <string name="gallery_diff_level">Nivel Δ</string>
+    <string name="gallery_diff_streak">Racha Δ</string>
+    <string name="gallery_diff_reps">Reps Totales Δ</string>
+    <string name="gallery_diff_days_unit">%1$dd</string>
+    <string name="gallery_timeline_title">ARCHIVO CRONOLÓGICO</string>
+    <string name="gallery_day_one_badge">DÍA 1</string>
+    <string name="gallery_latest_badge">ÚLTIMA</string>
+    <string name="gallery_photo_level">NVL %1$d</string>
+    <string name="gallery_photo_reps">%1$d totales</string>
+    <string name="gallery_photo_daily">%1$d reps hoy</string>
+    <string name="gallery_delete_title">¿Eliminar foto de progreso?</string>
+    <string name="gallery_delete_body">Se eliminarán permanentemente tanto el registro en la base de datos como el archivo físico en este dispositivo.</string>
+    <string name="gallery_delete_cd">Eliminar foto</string>
+    <string name="gallery_slider_cd">Deslizador comparativo antes y después</string>
+    <string name="gallery_detail_title">INSTANTÁNEA DE PROGRESO</string>
+    <string name="gallery_detail_set_before">Usar como Antes</string>
+    <string name="gallery_detail_set_after">Usar como Después</string>
+    <string name="gallery_detail_save_note">Guardar Nota</string>
+    <string name="gallery_detail_close">Cerrar</string>
+    <string name="gallery_photo_count">%1$d guardadas</string>
+    <string name="gallery_photo_cd">Foto de progreso del %1$s</string>
+
+    <!-- Historial -->
+    <string name="history_title">CRÓNICAS</string>
+    <string name="history_subtitle">Volumen, récords y registro de rango</string>
+    <string name="history_tab_stats">Evolución</string>
+    <string name="history_tab_codex">Códice</string>
+    <string name="history_chart_7d">7 Días</string>
+    <string name="history_chart_30d">30 Días</string>
+    <string name="history_pr_set">PR Una Serie</string>
+    <string name="history_pr_day">Máximo Diario</string>
+    <string name="history_sessions_count">Series Totales</string>
+    <string name="history_calendar_title">CALENDARIO DE DISCIPLINA (28D)</string>
+    <string name="history_recent_sets">SERIES RECIENTES</string>
+    <string name="history_rank_log">SUBIDAS Y BAJADAS DE NIVEL</string>
+    <string name="history_empty_sets">Aún no hay series registradas. Entra a la Arena para iniciar tu ascensión.</string>
+    <string name="history_empty_rank_log">Sin cambios de rango aún. Completa tus misiones diarias para ascender.</string>
+    <string name="history_delete_set_cd">Eliminar serie</string>
+    <string name="history_set_meta">%1$s • +%2$d XP</string>
+    <string name="history_reps_unit">%1$d reps</string>
+    <string name="history_log_penalty">PENALIZACIÓN</string>
+    <string name="history_log_ascend">ASCENSO</string>
+    <string name="history_log_redemption">REDENCIÓN</string>
+    <string name="history_chart_empty">Entrena en la Arena para graficar tu progreso.</string>
+
+    <!-- Ajustes -->
+    <string name="settings_title">SANTUARIO</string>
+    <string name="settings_subtitle">Reglas del Sistema, privacidad y respaldo</string>
+    <string name="settings_profile_section">IDENTIDAD DEL GUERRERO</string>
+    <string name="settings_save_name">Guardar</string>
+    <string name="settings_name_saved">Nombre del guerrero actualizado.</string>
+    <string name="settings_training_section">PARÁMETROS CIENTÍFICOS</string>
+    <string name="settings_rest_label">Descanso entre series: %1$ds</string>
+    <string name="settings_cadence_toggle">Activar guía de cadencia 2-1-1</string>
+    <string name="settings_haptic_toggle">Respuesta háptica en la Arena</string>
+    <string name="settings_backup_section">EXPORTACIÓN Y RESPALDO LOCAL</string>
+    <string name="settings_export_json">Exportar Respaldo JSON</string>
+    <string name="settings_export_csv">Exportar Registro CSV</string>
+    <string name="settings_export_success">Respaldo listo para compartir (%1$s).</string>
+    <string name="settings_export_error">No se pudo exportar el respaldo.</string>
+    <string name="settings_privacy_section">PRIVACIDAD Y ARQUITECTURA</string>
+    <string name="settings_privacy_body">OLYMPOS: Ascension es 100% local y offline. Tu historial, registros de rango y fotos de progreso permanecen exclusivamente en el almacenamiento privado de la app (Room SQLite + archivos internos). El permiso de internet, el respaldo en la nube y las APIs externas han sido eliminados.</string>
+    <string name="settings_sim_section">CONTROL DEL SISTEMA</string>
+    <string name="settings_sim_penalty_btn">Verificar Penalización Diaria</string>
+    <string name="settings_sim_penalty_none">Sin penalización pendiente. ¡Tu racha sigue intacta!</string>
+    <string name="settings_danger_section">BORRAR DATOS</string>
+    <string name="settings_reset_btn">Eliminar Progreso Local</string>
+    <string name="settings_reset_confirm_title">¿Eliminar Todo el Progreso?</string>
+    <string name="settings_reset_confirm_body">Se borrarán permanentemente tus series, registros de rango y fotos privadas de progreso en este dispositivo.</string>
+    <string name="settings_confirm">Eliminar</string>
+    <string name="settings_cancel">Cancelar</string>
+    <string name="settings_version">OLYMPOS: Ascension v2.0 (Offline)</string>
+
+    <!-- v1.1 Pestañas y Calendario -->
+    <string name="history_tab_variants">Variantes</string>
+    <string name="history_tab_physiology">Fisiología</string>
+    <string name="history_tab_codex_physio">Códice / Fisiología</string>
+    <string name="calendar_legend_today">Borde dorado = Hoy</string>
+    <string name="calendar_day_cd">Día %1$d: %2$d reps</string>
+    <string name="radar_vertex_format">%1$s %2$d</string>
+
+    <!-- v1.1 Calentamiento Pre-Arena y Proceso en Vivo -->
+    <string name="warmup_title">CALENTAMIENTO PRE-ARENA</string>
+    <string name="warmup_subtitle">Preparación articular opcional de 3 pasos (%1$d/3)</string>
+    <string name="warmup_ready">ARTICULACIONES LISTAS</string>
+    <string name="warmup_step_wrists">Movilidad de muñecas</string>
+    <string name="warmup_step_wrists_desc">10 círculos lentos y apoyo suave de palmas para preparar la articulación radiocarpiana.</string>
+    <string name="warmup_step_scapula">Retracción escapular</string>
+    <string name="warmup_step_scapula_desc">10 flexiones escapulares (protracción/retracción) para activar el serrato anterior.</string>
+    <string name="warmup_step_cuff">Activación de manguito rotador</string>
+    <string name="warmup_step_cuff_desc">12 rotaciones externas suaves o ángeles en pared para centrar la cabeza humeral.</string>
+
+    <string name="live_phys_title">PROCESO EN VIVO</string>
+    <string name="live_phys_set_time">Tiempo de serie: %1$ds</string>
+    <string name="live_phys_idle_badge">EN ESPERA</string>
+    <string name="live_phys_idle_desc">Inicia una serie o el descanso para observar tu sistema energético predominante en tiempo real.</string>
+    <string name="live_phys_atp_badge">SISTEMA ATP-PCr (0–10s)</string>
+    <string name="live_phys_atp_desc">Domina el sistema de fosfágenos: la fosfocreatina intramuscular regenera ATP al instante para fuerza explosiva sin acidosis relevante.</string>
+    <string name="live_phys_glyc_badge">GLUCÓLISIS ANAERÓBICA (10–90s)</string>
+    <string name="live_phys_glyc_desc">El glucógeno muscular se degrada rápido generando ATP, iones H⁺ y lactato que elevan progresivamente la acidosis e inducen fatiga.</string>
+    <string name="live_phys_ox_badge">SISTEMA OXIDATIVO (90s+)</string>
+    <string name="live_phys_ox_desc">La fosforilación oxidativa mitocondrial incrementa su aporte aeróbico de ATP para sostener series largas de resistencia muscular.</string>
+    <string name="live_phys_rest_badge">RESÍNTESIS PCr (%1$d%% est.)</string>
+    <string name="live_phys_rest_desc">Durante un descanso de 60–120s se resintetiza el ~85–95% del ATP-PCr intramuscular vía aeróbica y se amortigua la acidosis (iones H⁺).</string>
+
+    <!-- v1.1 Exportación SAF -->
+    <string name="settings_saf_saved">Respaldo guardado en la ubicación elegida (%1$s).</string>
+    <string name="settings_saf_cancelled">Exportación cancelada.</string>
+
+    <!-- v1.1 Atlas de Fisiología Humana (5 Secciones Científicas) -->
+    <string name="phys_atlas_title">Atlas de Fisiología</string>
+    <string name="phys_atlas_subtitle">Ciencia del ejercicio estricta detrás de cada flexión</string>
+    <string name="phys_key_metrics">MÉTRICAS CLAVE</string>
+    <string name="phys_myth_label">NOTA DE EVIDENCIA</string>
+
+    <string name="phys_s1_title">1. Biomecánica de la Flexión</string>
+    <string name="phys_s1_tag">PALANCA DE 2.º GÉNERO</string>
+    <string name="phys_s1_body">La flexión estándar actúa como una palanca de segundo género: los pies son el fulcro, el centro de masa (resistencia) queda en medio y las palmas aplican la fuerza. Cambiar la inclinación altera directamente la carga mecánica sobre el tren superior.</string>
+    <string name="phys_s1_metrics">Inclinada: ~41–55% PC • Estándar: ~64% PC • Declinada: ~70–75% PC</string>
+    <string name="phys_s1_detail">Músculos principales: pectoralis major (aducción horizontal), deltoides anterior (flexión de hombro) y triceps brachii (extensión de codo). El serratus anterior estabiliza la escápula mientras el transverso y el recto abdominal mantienen la columna neutra de forma isométrica.</string>
+    <string name="phys_s1_myth">Dejar caer la cadera reduce el trabajo del core y comprime la zona lumbar. Contrae glúteos y mantén los codos cerca de ~45° para proteger el espacio subacromial.</string>
+
+    <string name="phys_s2_title">2. Sistemas Energéticos (Bioenergética)</string>
+    <string name="phys_s2_tag">3 VÍAS DE ATP</string>
+    <string name="phys_s2_body">El músculo nunca se apaga de un sistema para encender otro: las tres vías metabólicas coexisten y cambian su predominio según la duración e intensidad de la serie.</string>
+    <string name="phys_s2_metrics">ATP-PCr: 0–10s • Glucólisis: 10–90s • Oxidativo: Descanso y 90s+</string>
+    <string name="phys_s2_detail">El sistema ATP-Fosfocreatina (fosfágenos) sostiene esfuerzos explosivos (0–10s). La glucólisis anaeróbica cubre series de 10–90s acumulando iones H⁺ y lactato. El sistema oxidativo repone el ~85–95% de la fosfocreatina en 90–120s de descanso y sostiene series muy prolongadas.</string>
+    <string name="phys_s2_myth">El lactato NO es un residuo tóxico que cause las agujetas del día siguiente: actúa como combustible reutilizable y ayuda a amortiguar la acidez provocada por los iones H⁺.</string>
+
+    <string name="phys_s3_title">3. Fisiología Muscular e Hipertrofia</string>
+    <string name="phys_s3_tag">FILAMENTOS DESLIZANTES</string>
+    <string name="phys_s3_body">El impulso nervioso libera calcio (Ca²⁺) del retículo sarcoplásmico, permitiendo que las cabezas de miosina se unan a la actina y tiren de los filamentos hacia el centro del sarcómero (teoría de los filamentos deslizantes).</string>
+    <string name="phys_s3_metrics">Tensión • Estrés Metabólico • Daño Micro • Células Satélite</string>
+    <string name="phys_s3_detail">Los 3 mecanismos clave de adaptación son: (1) tensión mecánica alta en rango completo (potenciada por una excéntrica controlada de 2s), (2) estrés metabólico al acercarse a la fatiga y (3) daño muscular microscópico. Las células satélite se activan para reparar las fibras y donar mionúcleos.</string>
+    <string name="phys_s3_myth">No existe "tonificar" ni quemar grasa localizada: la definición visible resulta de preservar/hipertrofiar la fibra muscular junto con el balance energético global.</string>
+
+    <string name="phys_s4_title">4. Sistema Nervioso y Sobrecarga Progresiva</string>
+    <string name="phys_s4_tag">PRINCIPIO DE HENNEMAN</string>
+    <string name="phys_s4_body">Las primeras ganancias de fuerza (4–6 semanas) provienen principalmente de adaptaciones neurales del SNC: mejor coordinación intermuscular, mayor frecuencia de disparo y menor co-activación antagonista.</string>
+    <string name="phys_s4_metrics">Unidades Motoras • Frecuencia • Fatiga SNC • 48h Supercompensación</string>
+    <string name="phys_s4_detail">Bajo el Principio de Tamaño de Henneman, las unidades motoras pequeñas se reclutan primero y las de alto umbral (fibras rápidas) entran con alta fuerza o cercanía al fallo. La sobrecarga progresiva aumenta tensión o volumen respetando ~48h de descanso para la supercompensación.</string>
+    <string name="phys_s4_myth">Entrenar siempre al fallo extremo dispara la fatiga del sistema nervioso central (SNC), degrada la técnica y frena tu progresión en vez de acelerarla.</string>
+
+    <string name="phys_s5_title">5. Recuperación, Dolor y Señales de Alerta</string>
+    <string name="phys_s5_tag">DOMS VS LESIÓN</string>
+    <string name="phys_s5_body">Distinguir entre adaptación muscular normal y sobrecarga tendinosa o articular protege tu progreso a largo plazo. El crecimiento real ocurre fuera de la Arena.</string>
+    <string name="phys_s5_metrics">DOMS: 24–72h • Sueño / GH • Síntesis Proteica: ~24–48h</string>
+    <string name="phys_s5_detail">Las agujetas (DOMS) causan molestia difusa y simétrica con pico a las 24–72h tras un estímulo nuevo y ceden con movimiento suave. Un dolor agudo, punzante, unilateral o dentro de muñeca/codo/hombro que empeora con cada repetición indica posible irritación lesiva y exige descanso o regresión a inclinadas.</string>
+    <string name="phys_s5_myth">El sueño profundo impulsa pulsos de hormona de crecimiento (GH) y sostiene la síntesis proteica muscular (MPS). El lactato se normaliza en ~60 min y NO causa DOMS.</string>
+</resources>
